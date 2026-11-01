@@ -44,16 +44,16 @@
 <!--START_SECTION:waka-->
 
 ```txt
-From: 22 October 2026 - To: 29 October 2026
+From: 23 October 2026 - To: 30 October 2026
 
-Total Time: 6 hrs 32 mins
+Total Time: 5 hrs 19 mins
 
-Other      3 hrs 21 mins         █████████████░░░░░░░░░░░░   51.45 %
-PHP        1 hr 49 mins          ███████░░░░░░░░░░░░░░░░░░   28.03 %
-Markdown   41 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.59 %
-Python     20 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.14 %
-Java       18 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   04.73 %
-Bash       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.06 %
+Other      3 hrs 4 mins          ██████████████▒░░░░░░░░░░   57.97 %
+PHP        1 hr 2 mins           █████░░░░░░░░░░░░░░░░░░░░   19.53 %
+Markdown   32 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.28 %
+Python     20 mins               █▓░░░░░░░░░░░░░░░░░░░░░░░   06.32 %
+Java       18 mins               █▒░░░░░░░░░░░░░░░░░░░░░░░   05.82 %
+Bash       0 secs                ░░░░░░░░░░░░░░░░░░░░░░░░░   00.07 %
 ```
 
 <!--END_SECTION:waka-->
